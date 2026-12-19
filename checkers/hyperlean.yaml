@@ -30,10 +30,10 @@ description: |
   The build runs `scripts/build-pgo.sh`, which produces a native PGO release
   binary trained strictly on a SHA-256-verified Lean 4.36.0 `Init` export.
 language: rust
-version: "0.1.1"
+version: "0.1.2"
 url: https://github.com/seanyang0813/hyperlean
 ref: main
-rev: f2aac33046765584977c06cef3eb235db7349a6c
+rev: f99a9de7a7cdba3550f354ee4ee7b8f79435e120
 build: |
   set -eu
   bash scripts/build-pgo.sh
